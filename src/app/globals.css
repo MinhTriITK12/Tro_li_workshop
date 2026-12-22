@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #f5f5f7;
+    color: #1d1d1f;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #f5f5f7;
+    color: #1d1d1f;
+    min-height: 100vh;
+  }
+}
+
+@layer utilities {
+  .apple-card {
+    @apply bg-white border border-black/[0.06] rounded-2xl shadow-apple transition-all duration-200;
+  }
+
+  .apple-card-hover {
+    @apply hover:shadow-appleHover hover:border-black/[0.1];
+  }
+
+  .apple-glass {
+    @apply bg-white/80 backdrop-blur-md border-b border-black/[0.06];
+  }
+
+  .apple-input {
+    @apply w-full rounded-xl border border-black/[0.1] bg-[#F5F5F7]/60 px-3.5 py-2.5 text-sm text-[#1D1D1F] placeholder:text-[#86868B] transition-all duration-150 focus:border-[#0071E3] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#0071E3]/10;
+  }
+
+  .apple-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-[#0071E3] px-4 py-2 text-sm font-medium text-white transition-all duration-150 hover:bg-[#0077ED] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .apple-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-black/[0.08] bg-white px-4 py-2 text-sm font-medium text-[#1D1D1F] transition-all duration-150 hover:bg-[#F5F5F7] active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+}
